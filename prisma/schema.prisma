@@ -1,0 +1,49 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Setting {
+  key       String   @id
+  value     String
+  updatedAt DateTime @updatedAt
+}
+
+model Task {
+  id           String   @id @default(cuid())
+  title        String
+  youtubeUrl   String?
+  youtubeTitle String?
+  category     String   @default("electronic")
+  style        String   @default("tiktok")
+  status       String   @default("pending")
+  statusLog    String?
+  progress     Int      @default(0)
+  error        String?
+  config       String?  // JSON string containing advanced video settings
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+  clips        Clip[]
+}
+
+model Clip {
+  id               String   @id @default(cuid())
+  taskId           String
+  title            String
+  script           String
+  startTime        Float
+  endTime          Float
+  segments         String?
+  useOriginalAudio Boolean  @default(false)
+  videoPath        String?
+  audioPath        String?
+  subtitlePath     String?
+  telegramSent     Boolean  @default(false)
+  telegramMsgId    String?
+  createdAt        DateTime @default(now())
+  task             Task     @relation(fields: [taskId], references: [id], onDelete: Cascade)
+}

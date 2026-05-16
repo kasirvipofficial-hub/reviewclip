@@ -1,0 +1,134 @@
+[
+  {
+    "id": "VID-2024-001",
+    "title": "5 Rekomendasi Mejikom Mini Terbaik",
+    "status": "completed",
+    "category": "electronic",
+    "priority": "tiktok",
+    "youtubeUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    "clips": [
+      {
+        "id": "c1",
+        "url": "https://www.w3schools.com/html/mov_bbb.mp4",
+        "title": "Philips Daily Collection Rice Cooker",
+        "script": "Cek rice cooker mini dari Philips ini! Kapasitas 0.7L, pas banget buat anak kos atau keluarga kecil. Masak nasi jadi lebih praktis!",
+        "telegramSent": true
+      },
+      {
+        "id": "c2",
+        "url": "https://www.w3schools.com/html/movie.mp4",
+        "title": "Miyako MCM-606B Rice Cooker",
+        "script": "Si mungil dari Miyako ini hemat listrik banget cuma 350 watt. Harganya juga ramah di kantong, kualitas jempolan!",
+        "telegramSent": false
+      },
+      {
+        "id": "c3",
+        "url": "https://www.w3schools.com/html/mov_bbb.mp4",
+        "title": "Cosmo Mini Digital Rice Cooker",
+        "script": "Mau yang lebih modern? Cosmo punya versi digitalnya! Ada fitur keep warm sampai 48 jam lho.",
+        "telegramSent": true
+      }
+    ]
+  },
+  {
+    "id": "VID-2024-002",
+    "title": "Outfits Lebaran Pria 2024",
+    "status": "completed",
+    "category": "fashion",
+    "priority": "professional",
+    "youtubeUrl": "https://www.youtube.com/watch?v=style",
+    "clips": [
+      {
+        "id": "f1",
+        "url": "https://www.w3schools.com/html/movie.mp4",
+        "title": "Kemeja Koko Linen Premium",
+        "script": "Tampil rapi tapi tetap adem dengan kemeja koko linen ini. Tersedia dalam 5 warna earth tone.",
+        "telegramSent": false
+      },
+      {
+        "id": "f2",
+        "url": "https://www.w3schools.com/html/mov_bbb.mp4",
+        "title": "Celana Chino Slim Fit",
+        "script": "Padukan kemeja koko kamu dengan chino slim fit ini biar makin stylish di hari raya.",
+        "telegramSent": true
+      }
+    ]
+  },
+  {
+    "id": "VID-2024-003",
+    "title": "Alat Pel Otomatis Viral",
+    "status": "rendering",
+    "category": "home",
+    "priority": "tiktok",
+    "youtubeUrl": "https://www.youtube.com/watch?v=pel",
+    "clips": []
+  },
+  {
+    "id": "VID-2024-004",
+    "title": "Rekomendasi Serum Glowing",
+    "status": "completed",
+    "category": "beauty",
+    "priority": "tiktok",
+    "youtubeUrl": "https://www.youtube.com/watch?v=serum",
+    "clips": [
+      {
+        "id": "b1",
+        "url": "https://www.w3schools.com/html/movie.mp4",
+        "title": "Niacinamide 10% Serum",
+        "script": "Bikin wajah cerah dan pori-pori mengecil cuma dalam 2 minggu. Wajib coba buat yang mau glowing!",
+        "telegramSent": true
+      }
+    ]
+  },
+  {
+    "id": "VID-2024-005",
+    "title": "Keyboard Mechanical Murah 2024",
+    "status": "downloading",
+    "category": "electronic",
+    "priority": "funny",
+    "youtubeUrl": "https://www.youtube.com/watch?v=kb",
+    "clips": []
+  },
+  {
+    "id": "VID-2024-006",
+    "title": "Ide Dekorasi Kamar Estetik",
+    "status": "analyzing",
+    "category": "home",
+    "priority": "tiktok",
+    "youtubeUrl": "https://www.youtube.com/watch?v=dekor",
+    "clips": []
+  },
+  {
+    "id": "VID-2024-007",
+    "title": "Sepatu Lari Under 500k",
+    "status": "completed",
+    "category": "fashion",
+    "priority": "professional",
+    "youtubeUrl": "https://www.youtube.com/watch?v=shoes",
+    "clips": [
+      {
+        "id": "s1",
+        "url": "https://www.w3schools.com/html/mov_bbb.mp4",
+        "title": "Brand X Running Shoes",
+        "script": "Cushion empuk dan ringan, cocok banget buat daily running kamu. Harganya cuma 400 ribuan!",
+        "telegramSent": false
+      },
+      {
+        "id": "s2",
+        "url": "https://www.w3schools.com/html/movie.mp4",
+        "title": "Ultra Light Runner",
+        "script": "Beratnya cuma 200 gram! Berasa nggak pakai sepatu pas lari.",
+        "telegramSent": true
+      }
+    ]
+  },
+  {
+    "id": "VID-2024-008",
+    "title": "Microwave Hemat Listrik",
+    "status": "failed",
+    "category": "electronic",
+    "priority": "professional",
+    "youtubeUrl": "https://www.youtube.com/watch?v=fail",
+    "clips": []
+  }
+]
